@@ -1,0 +1,158 @@
+@using D_DWeb.Data
+@model PaginatedList<D_DWeb.Data.Entities.Monster>
+
+@{
+    ViewData["Title"] = "Search Results";
+    var searchTerm = ViewBag.SearchTerm as string; // this retrives the search term of the user 
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-lg-10 mx-auto">
+            <!-- This is the serachbar r-->
+            <div class="card shadow-sm mb-4" style="border: none">
+                <div class="card-body" style="background-color: #262626;">
+                    <form asp-action="Search" method="get" class="row g-3">
+                        <div class="col-md-10">
+                            <div class="input-group">
+                                <input type="text" 
+                                       class="form-control" 
+                                       name="searchTerm" 
+                                       value="@searchTerm"
+                                       placeholder="Search monsters..." 
+                                       />
+                                <button class="btn" type="submit" style="background-color: #8B0000; color: white">
+                                    Search
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <a asp-action="Index" class="btn btn-outline-secondary w-100">
+                                New Search
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- This is the serach header doesn't execute if the search bar is empty -->
+            @if (!string.IsNullOrEmpty(searchTerm))
+            {
+                <div class="mb-4">
+                    <h2>Search Results for: <span class="text-primary">"@searchTerm"</span></h2>
+                    <!--<p class="text-muted">Found <strong>@Model.Count()</strong> monster(s)</p>-->
+                </div>
+            }
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <!-- Pagination buttons for going across pages -->
+                <div>
+                    @{
+                        var prevDisabled = !Model.HasPreviousPage ? "disabled" : "";
+                        var nextDisabled = !Model.HasNextPage ? "disabled" : "";
+                    }
+                    <a asp-action="Search" method="get"
+                       asp-route-searchTerm=@(searchTerm)
+                       asp-route-pageNumber="@(Model.PageIndex - 1)"
+                       asp-route-sortOrder="@ViewBag.CurrentOrder"
+                       class="btn @prevDisabled" style="background-color: ButtonFace; margin-bottom: 5px">
+                        Previous
+                    </a>
+                    <a asp-action="Search" method="get"
+                       asp-route-pageNumber="@(Model.PageIndex + 1)"
+                       asp-route-searchTerm=@(searchTerm)
+                       asp-route-sortOrder="@ViewBag.CurrentOrder"
+                       class="btn @nextDisabled" style="background-color: ButtonFace; margin-right: 10px; margin-bottom: 5px">
+                        Next
+                    </a>
+                    <div style="margin-bottom: 10px">Page @(Model.PageIndex) - @(Model.TotalPages)</div>
+                </div>
+
+                <!-- Sort Button -->
+                <div class="mb-3 d-flex justify-content-end">
+                    <a asp-action="Search"
+                       asp-route-searchTerm="@searchTerm"
+                       asp-route-pageNumber="@Model.PageIndex"
+                       asp-route-sortOrder="@ViewBag.NextOrder"
+                       class="btn btn-sm btn-outline-light">
+
+                        @if (ViewBag.CurrentOrder == "desc")
+                        {
+                            <span><i class="bi bi-sort-alpha-down"></i> Z → A</span>
+                        }
+                        else
+                        {
+                            <span><i class="bi bi-sort-alpha-up"></i> A → Z</span>
+                        }
+                    </a>
+                </div>
+            </div>
+
+            <!-- Results -->
+            @if (Model.Any())
+            {
+                <div class="row g-4">
+                    @foreach (var monster in Model)
+                    {
+                        <div class="col-md-6 col-lg-4" >
+                            <div class="card h-100 shadow-sm hover-card" style="background-color: #262626;">
+                                <div class="card-body d-flex flex-column" style="background-color: #262626;">
+                                    <h5 class="card-title text-primary">
+                                        @monster.Name
+                                    </h5>
+                                    <p class="card-text text-muted small mb-3">
+                                        <code>@monster.Index</code>
+                                    </p>
+                                    <div class="mt-auto">
+                                        <a asp-action="DetailsByIndex" 
+                                           asp-route-index="@monster.Index" 
+                                           class="btn btn-primary w-100">
+                                            <i class="bi bi-book"></i> View Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <!-- No Results -->
+                <div class="card border-warning">
+                    <div class="card-body text-center py-5">
+                        <div class="mb-3">
+                            <i class="bi bi-search" style="font-size: 3rem; color: #ffc107;"></i>
+                        </div>
+                        <h4>No Monsters Found</h4>
+                        <p class="text-muted">
+                            No monsters matching "<strong>@searchTerm</strong>" were found.
+                        </p>
+                        <hr>
+                        <p class="mb-3">Suggestions:</p>
+                        <ul class="list-unstyled">
+                            <li>✓ Try different keywords</li>
+                            <li>✓ Check your spelling</li>
+                            <li>✓ Use broader terms (e.g., "dragon" instead of "ancient red dragon")</li>
+                        </ul>
+                        <a asp-action="Index" class="btn btn-primary mt-3">
+                            Try Another Search
+                        </a>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-card {
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .hover-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.5rem 1rem black !important;
+    }
+</style>

@@ -1,0 +1,146 @@
+﻿@model IEnumerable<D_DWeb.Data.Entities.Monster>
+
+@{
+    ViewData["Title"] = "Search Monsters";
+    var searchTerm = ViewBag.SearchTerm as string;
+    var hasSearched = !string.IsNullOrEmpty(searchTerm);
+}
+
+<div class="container mt-4">
+    <h1>Search Monsters</h1>
+    <p class="lead">Find and manage D&D monsters</p>
+
+    <!-- Search Bar -->
+    <div class="card shadow-sm mb-4" style="border: none">
+        <div class="card-body" style="background-color: #262626;">
+            <form asp-action="Search" method="get" class="row g-3">
+                <div class="col-md-10">
+                    <div class="input-group">
+                        <input type="text"
+                               class="form-control"
+                               name="searchTerm"
+                               value="@searchTerm"
+                               placeholder="Search monsters by name or keyword..."
+                               autofocus />
+                        <button class="btn" type="submit" style="background-color: #8B0000; color: white">
+                            <i class="bi bi-search"></i> Search
+                        </button>
+                    </div>
+                    <small class="text-muted">
+                        Search is case-insensitive and will match any part of the monster name.
+                    </small>
+                </div>
+                <div class="col-md-2">
+                    <a asp-action="Index" class="btn btn-outline-secondary w-100">
+                        Back to List
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Initial Search Help (shown when no search has been performed) -->
+    @if (!hasSearched)
+    {
+        <div class="card shadow-sm" style="background-color: #262626; border: none;">
+            <div class="card-body">
+                <h5 class="card-title text-white">
+                    <i class="bi bi-info-circle text-primary"></i> Search Tips
+                </h5>
+                <p class="text-white">Enter a keyword to find monsters by name. Here are some examples:</p>
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul class="list-unstyled text-white">
+                            <li><i class="bi bi-arrow-right text-primary"></i> <strong>dragon</strong> - Find all dragons</li>
+                            <li><i class="bi bi-arrow-right text-primary"></i> <strong>ancient</strong> - Find ancient creatures</li>
+                            <li><i class="bi bi-arrow-right text-primary"></i> <strong>red</strong> - Find red-colored monsters</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-unstyled text-white">
+                            <li><i class="bi bi-arrow-right text-primary"></i> <strong>young</strong> - Find young variants</li>
+                            <li><i class="bi bi-arrow-right text-primary"></i> <strong>goblin</strong> - Find goblin-type monsters</li>
+                            <li><i class="bi bi-arrow-right text-primary"></i> <strong>giant</strong> - Find giant creatures</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+    <!-- Search Results -->
+    @if (hasSearched)
+    {
+        <div class="mb-3">
+            <h3>Search Results for: <span class="text-primary">"@searchTerm"</span></h3>
+            <p class="text-muted">Found <strong>@(Model?.Count() ?? 0)</strong> monster(s)</p>
+        </div>
+
+        @if (Model != null && Model.Any())
+        {
+            <hr />
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>@Html.DisplayNameFor(model => model.Name)</th>
+                            <th>@Html.DisplayNameFor(model => model.Index)</th>
+                            <th>@Html.DisplayNameFor(model => model.Url)</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td style="color:white">@Html.DisplayFor(modelItem => item.Name)</td>
+                                <td style="color: white">@Html.DisplayFor(modelItem => item.Index)</td>
+                                <td>
+                                    @if (!string.IsNullOrEmpty(item.Url))
+                                    {
+                                        var fullUrl = "https://www.dnd5eapi.co" + item.Url;
+                                        <a href="@fullUrl" target="_blank" class="text-decoration-none">
+                                            View Reference
+                                        </a>
+                                    }
+                                </td>
+                                <td>
+                                    <div class="btn-group" role="group">
+                                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-info" title="View Details">
+                                            Details
+                                        </a>
+                                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-warning" title="Edit">
+                                            Edit
+                                        </a>
+                                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger" title="Delete">
+                                            Delete
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <!-- No Results -->
+            <div class="alert alert-warning" role="alert">
+                <h4 class="alert-heading">
+                    <i class="bi bi-search"></i> No Monsters Found
+                </h4>
+                <p>
+                    No monsters matching "<strong>@searchTerm</strong>" were found.
+                </p>
+                <hr>
+                <p class="mb-0">Suggestions:</p>
+                <ul>
+                    <li>Try different keywords</li>
+                    <li>Check your spelling</li>
+                    <li>Use broader terms (e.g., "dragon" instead of "ancient red dragon")</li>
+                </ul>
+            </div>
+        }
+    }
+</div>

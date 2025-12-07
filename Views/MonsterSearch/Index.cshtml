@@ -1,0 +1,96 @@
+@{
+    ViewData["Title"] = "Monster Encyclopedia";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <!-- Header Section -->
+            <div class="text-center mb-5">
+                <h1 class="display-4" style="color: #8B0000;">Monster Encyclopedia</h1>
+                <p class="lead text-muted" style="color: #4B5563">Explore the vast collection of D&D monsters</p>
+            </div>
+
+            <!-- Search Card -->
+            <div class="card shadow-lg border-0 mb-5" style="background-color: #262626;">
+                <div class="card-body p-5">
+                    <form asp-action="Search" method="get">
+                        <div class="mb-4">
+                            <label for="searchTerm" class="form-label h5">
+                                <i class="bi bi-search"></i> Search for Monsters
+                            </label>
+                            <div class="input-group input-group-lg">
+                                <input type="text" 
+                                       class="form-control form-control-lg" 
+                                       id="searchTerm" 
+                                       name="searchTerm" 
+                                       placeholder="Enter monster name (e.g., dragon, goblin, beholder...)" 
+                                       required 
+                                       autofocus />
+                                <button class="btn btn-lg px-5" style="background-color: #8B0000;" type="submit">
+                                    Search
+                                </button>
+                            </div>
+                            <div class="form-text mt-2">
+                                Try searching for popular monsters like "dragon", "demon", "undead", or "giant"
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- This section will get data with preset keywords-->
+            <div class="row g-3 mb-5">
+                <div class="col-12">
+                    <h5 class="text-center mb-3">Popular Searches:</h5>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <a href="@Url.Action("Search", new { searchTerm = "dragon" })" class="btn btn-outline-danger w-100">
+                        Dragons
+                    </a>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <a href="@Url.Action("Search", new { searchTerm = "were" })" class="btn btn-outline-warning w-100">
+                        Weres
+                    </a>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <a href="@Url.Action("Search", new { searchTerm = "giant" })" class="btn btn-outline-primary w-100">
+                        Giants
+                    </a>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <a href="@Url.Action("Search", new { searchTerm = "vampire" })" class="btn btn-outline-success w-100">
+                        Vampires
+                    </a>
+                </div>
+            </div>
+
+            <!-- This will display all the description of the mosnter -->
+            <div class="card bg-dark border-0" style="background-color: #262626;">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="bi bi-info-circle"></i> About This Encyclopedia
+                    </h5>
+                    <p class="card-text">
+                        Search through hundreds of D&D monsters and view their complete statistics, abilities, 
+                        actions, and lore. Each monster entry includes detailed information pulled directly from 
+                        the official D&D 5th Edition API.
+                    </p>
+                    <ul class="list-unstyled mb-0">
+                        <li>Complete monster statistics</li>
+                        <li>Special abilities and actions</li>
+                        <li>Challenge ratings and XP values</li>
+                        <li>Legendary actions for epic creatures</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById('searchTerm').focus();
+    </script>
+}

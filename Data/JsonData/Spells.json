@@ -1,0 +1,219 @@
+﻿[
+  {
+    "Id": 0,
+    "Index": "acid-arrow",
+    "Name": "Acid Arrow",
+    "Level": 2,
+    "Url": "/api/2014/spells/acid-arrow"
+  },
+  {
+    "Id": 0,
+    "Index": "acid-splash",
+    "Name": "Acid Splash",
+    "Level": 0,
+    "Url": "/api/2014/spells/acid-splash"
+  },
+  {
+    "Id": 0,
+    "Index": "aid",
+    "Name": "Aid",
+    "Level": 2,
+    "Url": "/api/2014/spells/aid"
+  },
+  {
+    "Id": 0,
+    "Index": "alarm",
+    "Name": "Alarm",
+    "Level": 1,
+    "Url": "/api/2014/spells/alarm"
+  },
+  {
+    "Id": 0,
+    "Index": "alter-self",
+    "Name": "Alter Self",
+    "Level": 2,
+    "Url": "/api/2014/spells/alter-self"
+  },
+  {
+    "Id": 0,
+    "Index": "animal-friendship",
+    "Name": "Animal Friendship",
+    "Level": 1,
+    "Url": "/api/2014/spells/animal-friendship"
+  },
+  {
+    "Id": 0,
+    "Index": "animal-messenger",
+    "Name": "Animal Messenger",
+    "Level": 2,
+    "Url": "/api/2014/spells/animal-messenger"
+  },
+  {
+    "Id": 0,
+    "Index": "animal-shapes",
+    "Name": "Animal Shapes",
+    "Level": 8,
+    "Url": "/api/2014/spells/animal-shapes"
+  },
+  {
+    "Id": 0,
+    "Index": "animate-dead",
+    "Name": "Animate Dead",
+    "Level": 3,
+    "Url": "/api/2014/spells/animate-dead"
+  },
+  {
+    "Id": 0,
+    "Index": "animate-objects",
+    "Name": "Animate Objects",
+    "Level": 5,
+    "Url": "/api/2014/spells/animate-objects"
+  },
+  {
+    "Id": 0,
+    "Index": "antilife-shell",
+    "Name": "Antilife Shell",
+    "Level": 5,
+    "Url": "/api/2014/spells/antilife-shell"
+  },
+  {
+    "Id": 0,
+    "Index": "antimagic-field",
+    "Name": "Antimagic Field",
+    "Level": 8,
+    "Url": "/api/2014/spells/antimagic-field"
+  },
+  {
+    "Id": 0,
+    "Index": "antipathy-sympathy",
+    "Name": "Antipathy/Sympathy",
+    "Level": 8,
+    "Url": "/api/2014/spells/antipathy-sympathy"
+  },
+  {
+    "Id": 0,
+    "Index": "arcane-eye",
+    "Name": "Arcane Eye",
+    "Level": 4,
+    "Url": "/api/2014/spells/arcane-eye"
+  },
+  {
+    "Id": 0,
+    "Index": "arcane-hand",
+    "Name": "Arcane Hand",
+    "Level": 5,
+    "Url": "/api/2014/spells/arcane-hand"
+  },
+  {
+    "Id": 0,
+    "Index": "arcane-lock",
+    "Name": "Arcane Lock",
+    "Level": 2,
+    "Url": "/api/2014/spells/arcane-lock"
+  },
+  {
+    "Id": 0,
+    "Index": "arcane-sword",
+    "Name": "Arcane Sword",
+    "Level": 7,
+    "Url": "/api/2014/spells/arcane-sword"
+  },
+  {
+    "Id": 0,
+    "Index": "arcanists-magic-aura",
+    "Name": "Arcanist's Magic Aura",
+    "Level": 2,
+    "Url": "/api/2014/spells/arcanists-magic-aura"
+  },
+  {
+    "Id": 0,
+    "Index": "astral-projection",
+    "Name": "Astral Projection",
+    "Level": 9,
+    "Url": "/api/2014/spells/astral-projection"
+  },
+  {
+    "Id": 0,
+    "Index": "augury",
+    "Name": "Augury",
+    "Level": 2,
+    "Url": "/api/2014/spells/augury"
+  },
+  {
+    "Id": 0,
+    "Index": "awaken",
+    "Name": "Awaken",
+    "Level": 5,
+    "Url": "/api/2014/spells/awaken"
+  },
+  {
+    "Id": 0,
+    "Index": "bane",
+    "Name": "Bane",
+    "Level": 1,
+    "Url": "/api/2014/spells/bane"
+  },
+  {
+    "Id": 0,
+    "Index": "banishment",
+    "Name": "Banishment",
+    "Level": 4,
+    "Url": "/api/2014/spells/banishment"
+  },
+  {
+    "Id": 0,
+    "Index": "barkskin",
+    "Name": "Barkskin",
+    "Level": 2,
+    "Url": "/api/2014/spells/barkskin"
+  },
+  {
+    "Id": 0,
+    "Index": "beacon-of-hope",
+    "Name": "Beacon of Hope",
+    "Level": 3,
+    "Url": "/api/2014/spells/beacon-of-hope"
+  },
+  {
+    "Id": 0,
+    "Index": "bestow-curse",
+    "Name": "Bestow Curse",
+    "Level": 3,
+    "Url": "/api/2014/spells/bestow-curse"
+  },
+  {
+    "Id": 0,
+    "Index": "black-tentacles",
+    "Name": "Black Tentacles",
+    "Level": 4,
+    "Url": "/api/2014/spells/black-tentacles"
+  },
+  {
+    "Id": 0,
+    "Index": "blade-barrier",
+    "Name": "Blade Barrier",
+    "Level": 6,
+    "Url": "/api/2014/spells/blade-barrier"
+  },
+  {
+    "Id": 0,
+    "Index": "bless",
+    "Name": "Bless",
+    "Level": 1,
+    "Url": "/api/2014/spells/bless"
+  },
+  {
+    "Id": 0,
+    "Index": "blight",
+    "Name": "Blight",
+    "Level": 4,
+    "Url": "/api/2014/spells/blight"
+  },
+  {
+    "Id": 0,
+    "Index": "blindness-deafness",
+    "Name": "Blindness/Deafness",
+    "Level": 2,
+    "Url": "/api/2014/spells/blindness-deafness"
+  }
+]

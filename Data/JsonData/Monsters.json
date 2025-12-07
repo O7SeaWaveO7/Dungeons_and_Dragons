@@ -1,0 +1,668 @@
+[
+  {
+    "Id": 0,
+    "Index": "aboleth",
+    "Name": "Aboleth",
+    "Url": "/api/2014/monsters/aboleth"
+  },
+  {
+    "Id": 0,
+    "Index": "acolyte",
+    "Name": "Acolyte",
+    "Url": "/api/2014/monsters/acolyte"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-black-dragon",
+    "Name": "Adult Black Dragon",
+    "Url": "/api/2014/monsters/adult-black-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-blue-dragon",
+    "Name": "Adult Blue Dragon",
+    "Url": "/api/2014/monsters/adult-blue-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-brass-dragon",
+    "Name": "Adult Brass Dragon",
+    "Url": "/api/2014/monsters/adult-brass-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-bronze-dragon",
+    "Name": "Adult Bronze Dragon",
+    "Url": "/api/2014/monsters/adult-bronze-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-copper-dragon",
+    "Name": "Adult Copper Dragon",
+    "Url": "/api/2014/monsters/adult-copper-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-gold-dragon",
+    "Name": "Adult Gold Dragon",
+    "Url": "/api/2014/monsters/adult-gold-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-green-dragon",
+    "Name": "Adult Green Dragon",
+    "Url": "/api/2014/monsters/adult-green-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-red-dragon",
+    "Name": "Adult Red Dragon",
+    "Url": "/api/2014/monsters/adult-red-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-silver-dragon",
+    "Name": "Adult Silver Dragon",
+    "Url": "/api/2014/monsters/adult-silver-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "adult-white-dragon",
+    "Name": "Adult White Dragon",
+    "Url": "/api/2014/monsters/adult-white-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "air-elemental",
+    "Name": "Air Elemental",
+    "Url": "/api/2014/monsters/air-elemental"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-black-dragon",
+    "Name": "Ancient Black Dragon",
+    "Url": "/api/2014/monsters/ancient-black-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-blue-dragon",
+    "Name": "Ancient Blue Dragon",
+    "Url": "/api/2014/monsters/ancient-blue-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-brass-dragon",
+    "Name": "Ancient Brass Dragon",
+    "Url": "/api/2014/monsters/ancient-brass-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-bronze-dragon",
+    "Name": "Ancient Bronze Dragon",
+    "Url": "/api/2014/monsters/ancient-bronze-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-copper-dragon",
+    "Name": "Ancient Copper Dragon",
+    "Url": "/api/2014/monsters/ancient-copper-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-gold-dragon",
+    "Name": "Ancient Gold Dragon",
+    "Url": "/api/2014/monsters/ancient-gold-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-green-dragon",
+    "Name": "Ancient Green Dragon",
+    "Url": "/api/2014/monsters/ancient-green-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-red-dragon",
+    "Name": "Ancient Red Dragon",
+    "Url": "/api/2014/monsters/ancient-red-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-silver-dragon",
+    "Name": "Ancient Silver Dragon",
+    "Url": "/api/2014/monsters/ancient-silver-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "ancient-white-dragon",
+    "Name": "Ancient White Dragon",
+    "Url": "/api/2014/monsters/ancient-white-dragon"
+  },
+  {
+    "Id": 0,
+    "Index": "androsphinx",
+    "Name": "Androsphinx",
+    "Url": "/api/2014/monsters/androsphinx"
+  },
+  {
+    "Id": 0,
+    "Index": "animated-armor",
+    "Name": "Animated Armor",
+    "Url": "/api/2014/monsters/animated-armor"
+  },
+  {
+    "Id": 0,
+    "Index": "ankheg",
+    "Name": "Ankheg",
+    "Url": "/api/2014/monsters/ankheg"
+  },
+  {
+    "Id": 0,
+    "Index": "ape",
+    "Name": "Ape",
+    "Url": "/api/2014/monsters/ape"
+  },
+  {
+    "Id": 0,
+    "Index": "archmage",
+    "Name": "Archmage",
+    "Url": "/api/2014/monsters/archmage"
+  },
+  {
+    "Id": 0,
+    "Index": "assassin",
+    "Name": "Assassin",
+    "Url": "/api/2014/monsters/assassin"
+  },
+  {
+    "Id": 0,
+    "Index": "awakened-shrub",
+    "Name": "Awakened Shrub",
+    "Url": "/api/2014/monsters/awakened-shrub"
+  },
+  {
+    "Id": 0,
+    "Index": "awakened-tree",
+    "Name": "Awakened Tree",
+    "Url": "/api/2014/monsters/awakened-tree"
+  },
+  {
+    "Id": 0,
+    "Index": "axe-beak",
+    "Name": "Axe Beak",
+    "Url": "/api/2014/monsters/axe-beak"
+  },
+  {
+    "Id": 0,
+    "Index": "azer",
+    "Name": "Azer",
+    "Url": "/api/2014/monsters/azer"
+  },
+  {
+    "Id": 0,
+    "Index": "baboon",
+    "Name": "Baboon",
+    "Url": "/api/2014/monsters/baboon"
+  },
+  {
+    "Id": 0,
+    "Index": "badger",
+    "Name": "Badger",
+    "Url": "/api/2014/monsters/badger"
+  },
+  {
+    "Id": 0,
+    "Index": "balor",
+    "Name": "Balor",
+    "Url": "/api/2014/monsters/balor"
+  },
+  {
+    "Id": 0,
+    "Index": "bandit",
+    "Name": "Bandit",
+    "Url": "/api/2014/monsters/bandit"
+  },
+  {
+    "Id": 0,
+    "Index": "bandit-captain",
+    "Name": "Bandit Captain",
+    "Url": "/api/2014/monsters/bandit-captain"
+  },
+  {
+    "Id": 0,
+    "Index": "barbed-devil",
+    "Name": "Barbed Devil",
+    "Url": "/api/2014/monsters/barbed-devil"
+  },
+  {
+    "Id": 0,
+    "Index": "basilisk",
+    "Name": "Basilisk",
+    "Url": "/api/2014/monsters/basilisk"
+  },
+  {
+    "Id": 0,
+    "Index": "bat",
+    "Name": "Bat",
+    "Url": "/api/2014/monsters/bat"
+  },
+  {
+    "Id": 0,
+    "Index": "bearded-devil",
+    "Name": "Bearded Devil",
+    "Url": "/api/2014/monsters/bearded-devil"
+  },
+  {
+    "Id": 0,
+    "Index": "behir",
+    "Name": "Behir",
+    "Url": "/api/2014/monsters/behir"
+  },
+  {
+    "Id": 0,
+    "Index": "berserker",
+    "Name": "Berserker",
+    "Url": "/api/2014/monsters/berserker"
+  },
+  {
+    "Id": 0,
+    "Index": "black-bear",
+    "Name": "Black Bear",
+    "Url": "/api/2014/monsters/black-bear"
+  },
+  {
+    "Id": 0,
+    "Index": "black-dragon-wyrmling",
+    "Name": "Black Dragon Wyrmling",
+    "Url": "/api/2014/monsters/black-dragon-wyrmling"
+  },
+  {
+    "Id": 0,
+    "Index": "black-pudding",
+    "Name": "Black Pudding",
+    "Url": "/api/2014/monsters/black-pudding"
+  },
+  {
+    "Id": 0,
+    "Index": "blink-dog",
+    "Name": "Blink Dog",
+    "Url": "/api/2014/monsters/blink-dog"
+  },
+  {
+    "Id": 0,
+    "Index": "blood-hawk",
+    "Name": "Blood Hawk",
+    "Url": "/api/2014/monsters/blood-hawk"
+  },
+  {
+    "Id": 0,
+    "Index": "blue-dragon-wyrmling",
+    "Name": "Blue Dragon Wyrmling",
+    "Url": "/api/2014/monsters/blue-dragon-wyrmling"
+  },
+  {
+    "Id": 0,
+    "Index": "boar",
+    "Name": "Boar",
+    "Url": "/api/2014/monsters/boar"
+  },
+  {
+    "Id": 0,
+    "Index": "bone-devil",
+    "Name": "Bone Devil",
+    "Url": "/api/2014/monsters/bone-devil"
+  },
+  {
+    "Id": 0,
+    "Index": "brass-dragon-wyrmling",
+    "Name": "Brass Dragon Wyrmling",
+    "Url": "/api/2014/monsters/brass-dragon-wyrmling"
+  },
+  {
+    "Id": 0,
+    "Index": "bronze-dragon-wyrmling",
+    "Name": "Bronze Dragon Wyrmling",
+    "Url": "/api/2014/monsters/bronze-dragon-wyrmling"
+  },
+  {
+    "Id": 0,
+    "Index": "brown-bear",
+    "Name": "Brown Bear",
+    "Url": "/api/2014/monsters/brown-bear"
+  },
+  {
+    "Id": 0,
+    "Index": "bugbear",
+    "Name": "Bugbear",
+    "Url": "/api/2014/monsters/bugbear"
+  },
+  {
+    "Id": 0,
+    "Index": "bulette",
+    "Name": "Bulette",
+    "Url": "/api/2014/monsters/bulette"
+  },
+  {
+    "Id": 0,
+    "Index": "camel",
+    "Name": "Camel",
+    "Url": "/api/2014/monsters/camel"
+  },
+  {
+    "Id": 0,
+    "Index": "cat",
+    "Name": "Cat",
+    "Url": "/api/2014/monsters/cat"
+  },
+  {
+    "Id": 0,
+    "Index": "centaur",
+    "Name": "Centaur",
+    "Url": "/api/2014/monsters/centaur"
+  },
+  {
+    "Id": 0,
+    "Index": "chain-devil",
+    "Name": "Chain Devil",
+    "Url": "/api/2014/monsters/chain-devil"
+  },
+  {
+    "Id": 0,
+    "Index": "chimera",
+    "Name": "Chimera",
+    "Url": "/api/2014/monsters/chimera"
+  },
+  {
+    "Id": 0,
+    "Index": "goblin",
+    "Name": "Goblin",
+    "Url": "/api/2014/monsters/goblin"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-ape",
+    "Name": "Giant Ape",
+    "Url": "/api/2014/monsters/giant-ape"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-badger",
+    "Name": "Giant Badger",
+    "Url": "/api/2014/monsters/giant-badger"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-bat",
+    "Name": "Giant Bat",
+    "Url": "/api/2014/monsters/giant-bat"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-boar",
+    "Name": "Giant Boar",
+    "Url": "/api/2014/monsters/giant-boar"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-centipede",
+    "Name": "Giant Centipede",
+    "Url": "/api/2014/monsters/giant-centipede"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-constrictor-snake",
+    "Name": "Giant Constrictor Snake",
+    "Url": "/api/2014/monsters/giant-constrictor-snake"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-crab",
+    "Name": "Giant Crab",
+    "Url": "/api/2014/monsters/giant-crab"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-crocodile",
+    "Name": "Giant Crocodile",
+    "Url": "/api/2014/monsters/giant-crocodile"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-eagle",
+    "Name": "Giant Eagle",
+    "Url": "/api/2014/monsters/giant-eagle"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-elk",
+    "Name": "Giant Elk",
+    "Url": "/api/2014/monsters/giant-elk"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-fire-beetle",
+    "Name": "Giant Fire Beetle",
+    "Url": "/api/2014/monsters/giant-fire-beetle"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-frog",
+    "Name": "Giant Frog",
+    "Url": "/api/2014/monsters/giant-frog"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-goat",
+    "Name": "Giant Goat",
+    "Url": "/api/2014/monsters/giant-goat"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-hyena",
+    "Name": "Giant Hyena",
+    "Url": "/api/2014/monsters/giant-hyena"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-lizard",
+    "Name": "Giant Lizard",
+    "Url": "/api/2014/monsters/giant-lizard"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-octopus",
+    "Name": "Giant Octopus",
+    "Url": "/api/2014/monsters/giant-octopus"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-owl",
+    "Name": "Giant Owl",
+    "Url": "/api/2014/monsters/giant-owl"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-poisonous-snake",
+    "Name": "Giant Poisonous Snake",
+    "Url": "/api/2014/monsters/giant-poisonous-snake"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-rat",
+    "Name": "Giant Rat",
+    "Url": "/api/2014/monsters/giant-rat"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-rat-diseased",
+    "Name": "Giant Rat (Diseased)",
+    "Url": "/api/2014/monsters/giant-rat-diseased"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-scorpion",
+    "Name": "Giant Scorpion",
+    "Url": "/api/2014/monsters/giant-scorpion"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-sea-horse",
+    "Name": "Giant Sea Horse",
+    "Url": "/api/2014/monsters/giant-sea-horse"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-shark",
+    "Name": "Giant Shark",
+    "Url": "/api/2014/monsters/giant-shark"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-spider",
+    "Name": "Giant Spider",
+    "Url": "/api/2014/monsters/giant-spider"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-toad",
+    "Name": "Giant Toad",
+    "Url": "/api/2014/monsters/giant-toad"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-vulture",
+    "Name": "Giant Vulture",
+    "Url": "/api/2014/monsters/giant-vulture"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-wasp",
+    "Name": "Giant Wasp",
+    "Url": "/api/2014/monsters/giant-wasp"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-weasel",
+    "Name": "Giant Weasel",
+    "Url": "/api/2014/monsters/giant-weasel"
+  },
+  {
+    "Id": 0,
+    "Index": "giant-wolf-spider",
+    "Name": "Giant Wolf Spider",
+    "Url": "/api/2014/monsters/giant-wolf-spider"
+  },
+  {
+    "Id": 0,
+    "Index": "vampire-bat",
+    "Name": "Vampire, Bat Form",
+    "Url": "/api/2014/monsters/vampire-bat"
+  },
+  {
+    "Id": 0,
+    "Index": "vampire-mist",
+    "Name": "Vampire, Mist Form",
+    "Url": "/api/2014/monsters/vampire-mist"
+  },
+  {
+    "Id": 0,
+    "Index": "vampire-spawn",
+    "Name": "Vampire Spawn",
+    "Url": "/api/2014/monsters/vampire-spawn"
+  },
+  {
+    "Id": 0,
+    "Index": "vampire-vampire",
+    "Name": "Vampire, Vampire Form",
+    "Url": "/api/2014/monsters/vampire-vampire"
+  },
+  {
+    "Id": 0,
+    "Index": "werebear-bear",
+    "Name": "Werebear, Bear Form",
+    "Url": "/api/2014/monsters/werebear-bear"
+  },
+  {
+    "Id": 0,
+    "Index": "werebear-human",
+    "Name": "Werebear, Human Form",
+    "Url": "/api/2014/monsters/werebear-human"
+  },
+  {
+    "Id": 0,
+    "Index": "werebear-hybrid",
+    "Name": "Werebear, Hybrid Form",
+    "Url": "/api/2014/monsters/werebear-hybrid"
+  },
+  {
+    "Id": 0,
+    "Index": "wereboar-boar",
+    "Name": "Wereboar, Boar Form",
+    "Url": "/api/2014/monsters/wereboar-boar"
+  },
+  {
+    "Id": 0,
+    "Index": "wereboar-human",
+    "Name": "Wereboar, Human Form",
+    "Url": "/api/2014/monsters/wereboar-human"
+  },
+  {
+    "Id": 0,
+    "Index": "wereboar-hybrid",
+    "Name": "Wereboar, Hybrid Form",
+    "Url": "/api/2014/monsters/wereboar-hybrid"
+  },
+  {
+    "Id": 0,
+    "Index": "wererat-human",
+    "Name": "Wererat, Human Form",
+    "Url": "/api/2014/monsters/wererat-human"
+  },
+  {
+    "Id": 0,
+    "Index": "wererat-hybrid",
+    "Name": "Wererat, Hybrid Form",
+    "Url": "/api/2014/monsters/wererat-hybrid"
+  },
+  {
+    "Id": 0,
+    "Index": "wererat-rat",
+    "Name": "Wererat, Rat Form",
+    "Url": "/api/2014/monsters/wererat-rat"
+  },
+  {
+    "Id": 0,
+    "Index": "weretiger-human",
+    "Name": "Weretiger, Human Form",
+    "Url": "/api/2014/monsters/weretiger-human"
+  },
+  {
+    "Id": 0,
+    "Index": "weretiger-hybrid",
+    "Name": "Weretiger, Hybrid Form",
+    "Url": "/api/2014/monsters/weretiger-hybrid"
+  },
+  {
+    "Id": 0,
+    "Index": "weretiger-tiger",
+    "Name": "Weretiger, Tiger Form",
+    "Url": "/api/2014/monsters/weretiger-tiger"
+  },
+  {
+    "Id": 0,
+    "Index": "werewolf-human",
+    "Name": "Werewolf, Human Form",
+    "Url": "/api/2014/monsters/werewolf-human"
+  },
+  {
+    "Id": 0,
+    "Index": "werewolf-hybrid",
+    "Name": "Werewolf, Hybrid Form",
+    "Url": "/api/2014/monsters/werewolf-hybrid"
+  },
+  {
+    "Id": 0,
+    "Index": "werewolf-wolf",
+    "Name": "Werewolf, Wolf Form",
+    "Url": "/api/2014/monsters/werewolf-wolf"
+  }
+]

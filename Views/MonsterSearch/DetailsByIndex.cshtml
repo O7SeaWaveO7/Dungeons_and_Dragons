@@ -1,0 +1,315 @@
+@model D_DWeb.Data.Entities.MonsterDetailViewModel
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="container mt-4" >
+    <div class="row">
+        <div class="col-lg-10 mx-auto">
+            <!-- Back Button -->
+            <div class="mb-3">
+                <a href="javascript:history.back()" class="btn btn-outline-secondary">
+                    <i class="bi bi-arrow-left"></i> Back to Search
+                </a>
+            </div>
+
+            <!-- Monster Header -->
+            <div class="card shadow-lg border-0 mb-4">
+                <div class="card-header" style="background-color: #8B0000; color: white">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h1 class="mb-0">@Model.Name</h1>
+                            <p class="mb-0 opacity-75">
+                                @Model.Size @Model.Type, @Model.Alignment
+                            </p>
+                        </div>
+                        <div class="col-md-4 text-end">
+                            <h3 class="mb-0">CR @Model.Challenge_Rating</h3>
+                            <small>@Model.Xp XP</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body" style="color: black">
+                    @if (!string.IsNullOrEmpty(Model.Image))
+                    {
+                        <div class="text-center mb-4">
+                            <img src="@($"https://www.dnd5eapi.co{Model.Image}")"
+                                 alt="@Model.Name"
+                                 class="img-fluid rounded shadow"
+                                 style="max-height: 300px;" />
+                        </div>
+                    }
+
+                    <!-- Basic Stats -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-primary">Armor Class</h6>
+                                    <p class="h4 mb-0">
+                                        @if (Model.Armor_Class != null && Model.Armor_Class.Any())
+                                        {
+                                            @Model.Armor_Class.First().Value
+                                            if (!string.IsNullOrEmpty(Model.Armor_Class.First().Type))
+                                            {
+                                                <small class="text-muted">(@Model.Armor_Class.First().Type)</small>
+                                            }
+                                        }
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-primary">Hit Points</h6>
+                                    <p class="h4 mb-0">
+                                        @Model.Hit_Points
+                                        <small class="text-muted">(@Model.Hit_Dice)</small>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Speed -->
+                    <div class="card bg-light mb-4">
+                        <div class="card-body">
+                            <h6 class="card-title text-primary">Speed</h6>
+                            <p class="mb-0">
+                                @if (Model.Speed != null)
+                                {
+                                    if (!string.IsNullOrEmpty(Model.Speed.Walk)) { <span class="me-3"><strong>Walk:</strong> @Model.Speed.Walk</span> }
+                                    if (!string.IsNullOrEmpty(Model.Speed.Fly)) { <span class="me-3"><strong>Fly:</strong> @Model.Speed.Fly</span> }
+                                    if (!string.IsNullOrEmpty(Model.Speed.Swim)) { <span class="me-3"><strong>Swim:</strong> @Model.Speed.Swim</span> }
+                                    if (!string.IsNullOrEmpty(Model.Speed.Burrow)) { <span class="me-3"><strong>Burrow:</strong> @Model.Speed.Burrow</span> }
+                                }
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Ability Scores -->
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary mb-3">Ability Scores</h5>
+                            <div class="row text-center g-2">
+                                <div class="col">
+                                    <div class="p-3 bg-light rounded">
+                                        <div class="text-muted small">STR</div>
+                                        <div class="h4 mb-0">@Model.Strength</div>
+                                        <div class="small text-muted">(@((Model.Strength - 10) / 2 >= 0 ? "+" : "")@((Model.Strength - 10) / 2))</div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="p-3 bg-light rounded">
+                                        <div class="text-muted small">DEX</div>
+                                        <div class="h4 mb-0">@Model.Dexterity</div>
+                                        <div class="small text-muted">(@((Model.Dexterity - 10) / 2 >= 0 ? "+" : "")@((Model.Dexterity - 10) / 2))</div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="p-3 bg-light rounded">
+                                        <div class="text-muted small">CON</div>
+                                        <div class="h4 mb-0">@Model.Constitution</div>
+                                        <div class="small text-muted">(@((Model.Constitution - 10) / 2 >= 0 ? "+" : "")@((Model.Constitution - 10) / 2))</div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="p-3 bg-light rounded">
+                                        <div class="text-muted small">INT</div>
+                                        <div class="h4 mb-0">@Model.Intelligence</div>
+                                        <div class="small text-muted">(@((Model.Intelligence - 10) / 2 >= 0 ? "+" : "")@((Model.Intelligence - 10) / 2))</div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="p-3 bg-light rounded">
+                                        <div class="text-muted small">WIS</div>
+                                        <div class="h4 mb-0">@Model.Wisdom</div>
+                                        <div class="small text-muted">(@((Model.Wisdom - 10) / 2 >= 0 ? "+" : "")@((Model.Wisdom - 10) / 2))</div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="p-3 bg-light rounded">
+                                        <div class="text-muted small">CHA</div>
+                                        <div class="h4 mb-0">@Model.Charisma</div>
+                                        <div class="small text-muted">(@((Model.Charisma - 10) / 2 >= 0 ? "+" : "")@((Model.Charisma - 10) / 2))</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proficiencies, Immunities, etc. -->
+                    <div class="row g-3 mb-4">
+                        @if (Model.Proficiencies != null && Model.Proficiencies.Any())
+                        {
+                            <div class="col-md-6">
+                                <div class="card h-100">
+                                    <div class="card-body">
+                                        <h6 class="card-title text-primary">Proficiencies</h6>
+                                        <ul class="list-unstyled mb-0">
+                                            @foreach (var prof in Model.Proficiencies)
+                                            {
+                                                <li>@prof.proficiency.Name: +@prof.Value</li>
+                                            }
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+
+                        <div class="col-md-6">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    @if (Model.Damage_Immunities != null && Model.Damage_Immunities.Any())
+                                    {
+                                        <h6 class="text-primary">Damage Immunities</h6>
+                                        <p>@string.Join(", ", Model.Damage_Immunities)</p>
+                                    }
+                                    @if (Model.Damage_Resistances != null && Model.Damage_Resistances.Any())
+                                    {
+                                        <h6 class="text-primary">Damage Resistances</h6>
+                                        <p>@string.Join(", ", Model.Damage_Resistances)</p>
+                                    }
+                                    @if (Model.Damage_Vulnerabilities != null && Model.Damage_Vulnerabilities.Any())
+                                    {
+                                        <h6 class="text-primary">Damage Vulnerabilities</h6>
+                                        <p>@string.Join(", ", Model.Damage_Vulnerabilities)</p>
+                                    }
+                                    @if (Model.Condition_Immunities != null && Model.Condition_Immunities.Any())
+                                    {
+                                        <h6 class="text-primary">Condition Immunities</h6>
+                                        <p>@string.Join(", ", Model.Condition_Immunities)</p>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Senses and Languages -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-primary">Senses</h6>
+                                    @if (Model.Senses != null)
+                                    {
+                                        <p class="mb-0">
+                                            @if (!string.IsNullOrEmpty(Model.Senses.Blindsight)) { <span class="d-block">Blindsight: @Model.Senses.Blindsight</span> }
+                                            @if (!string.IsNullOrEmpty(Model.Senses.Darkvision)) { <span class="d-block">Darkvision: @Model.Senses.Darkvision</span> }
+                                            <span class="d-block">Passive Perception: @Model.Senses.Passive_Perception</span>
+                                        </p>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-primary">Languages</h6>
+                                    <p class="mb-0">@Model.Languages</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Special Abilities -->
+                    @if (Model.Special_Abilities != null && Model.Special_Abilities.Any())
+                    {
+                        <div class="card mb-4">
+                            <div class="card-header bg-warning text-dark">
+                                <h5 class="mb-0">✨ Special Abilities</h5>
+                            </div>
+                            <div class="card-body">
+                                @foreach (var ability in Model.Special_Abilities)
+                                {
+                                    <div class="mb-3">
+                                        <h6 class="text-primary">
+                                            @ability.Name
+                                            @if (ability.Usage != null && ability.Usage.Times != null)
+                                            {
+                                                <small class="text-muted">(@ability.Usage.Times/@ability.Usage.Type)</small>
+                                            }
+                                        </h6>
+                                        <p class="mb-0">@ability.Desc</p>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    }
+
+                    <!-- Actions -->
+                    @if (Model.Actions != null && Model.Actions.Any())
+                    {
+                        <div class="card mb-4">
+                            <div class="card-header bg-danger text-white">
+                                <h5 class="mb-0">⚔️ Actions</h5>
+                            </div>
+                            <div class="card-body">
+                                @foreach (var action in Model.Actions)
+                                {
+                                    <div class="mb-3 pb-3 border-bottom">
+                                        <h6 class="text-danger">
+                                            @action.Name
+                                            @if (action.Usage != null)
+                                            {
+                                                <small class="text-muted">(Recharge @action.Usage.Min_Value-6)</small>
+                                            }
+                                        </h6>
+                                        <p class="mb-2">@action.Desc</p>
+                                        @if (action.Attack_Bonus != null)
+                                        {
+                                            <p class="mb-0 text-muted small"><strong>Attack Bonus:</strong> +@action.Attack_Bonus</p>
+                                        }
+                                        @if (action.Damage != null && action.Damage.Any())
+                                        {
+                                            <p class="mb-0 text-muted small">
+                                                <strong>Damage:</strong>
+                                                @foreach (var damage in action.Damage)
+                                                {
+                                                    <span>@damage.Damage_Dice @damage.Damage_Type.Name </span>
+                                                }
+                                            </p>
+                                        }
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    }
+
+                    <!-- Legendary Actions -->
+                    @if (Model.Legendary_Actions != null && Model.Legendary_Actions.Any())
+                    {
+                        <div class="card mb-4">
+                            <div class="card-header bg-dark text-white">
+                                <h5 class="mb-0">👑 Legendary Actions</h5>
+                            </div>
+                            <div class="card-body">
+                                <p class="text-muted small mb-3">
+                                    The @Model.Name can take 3 legendary actions, choosing from the options below. 
+                                    Only one legendary action option can be used at a time and only at the end of another creature's turn.
+                                </p>
+                                @foreach (var action in Model.Legendary_Actions)
+                                {
+                                    <div class="mb-3">
+                                        <h6 class="text-dark">@action.Name</h6>
+                                        <p class="mb-0">@action.Desc</p>
+                                        <p class="mb-0">@action.Damage</p>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <!-- Back Button -->
+            <div class="mb-3">
+                <a href="javascript:history.back()" class="btn btn-outline-secondary">
+                    <i class="bi bi-arrow-left"></i> Back to Search Results
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

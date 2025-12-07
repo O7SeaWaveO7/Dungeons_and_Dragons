@@ -1,0 +1,119 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<main>
+    <div class="text-center">
+        <h1 class="display-4">Welcome to Our DnD Search Hub</h1>
+        <p>
+            Welcome to DnD Search Hub a fast, friendly site built to help players, DMs,
+            and creators find Dungeons & Dragons content instantly. Whether you need a spell by name,
+            a monster by challenge rating, or quick inspiration.
+        </p>
+    </div>
+    <div class="button-search">
+        <a class="encyclopedia-btn" asp-area="" asp-controller="MonsterSearch" asp-action="Index">
+            Monster Encyclopedia
+        </a>
+    </div>
+    <section class="features container">
+        <div class="card">
+            <div class="card-icon" style="background-image: url('https://imgs.search.brave.com/FS3fTmOSEKA0wfR7b7Iy6kZYBQ59DIktcDwJPkJv3Go/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/d2FyZ2FtZXIuY29t/L3dwLWNvbnRlbnQv/c2l0ZXMvd2FyZ2Ft/ZXIvMjAyMi8wNy9i/ZXN0LWRuZC1zcGVs/bHMtMi01NTB4MzA5/LmpwZw');"></div>
+            <h3>Spells</h3>
+            <p>
+                Browse thousands of spells across all classes. Filter by level, school, and casting time. <br />
+                Still in Development
+            </p>
+        </div>
+        <div class="card">
+            <div class="card-icon" style="background-image: url('https://imgs.search.brave.com/Y49LxYtukWICkPn7T6u6jgi4t4To0oXmEqc8omtjTwQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9teXRo/am91cm5leXMuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy9teXRo/am91cm5leXMtZG5k/LW1vbnN0ZXItbGFy/Z2UtYmVob2xkZXIt/aW4tYS1kdW5nZW9u/LTMyMHg0ODAuanBn');"></div>
+            <h3>Monsters</h3>
+            <p>Find creatures by challenge rating, type, or environment. Perfect for quick encounters.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon" style="background-image: url('https://imgs.search.brave.com/jqkLyOw6fAd6WD7s-kwAcp4Al08lybrCnU4snLCmANs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vZHVuZ2Vv/bnNhbmRkcmFnb25z/ZmFuLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNC8wNi9i/ZXN0LXVuY29tbW9u/LW1hZ2ljLWl0ZW1z/LWRuZC01ZS13YW5k/LW9mLW1hZ2ljLW1p/c3NpbGVzLndlYnA_/cmVzaXplPTEwMjQs/MTAyNCZzc2w9MQ');"></div>
+            <h3>Items</h3>
+            <p>
+                Discover weapons, armor, and magical items. Complete with stats and descriptions. <br />
+                Still in Development
+            </p>
+        </div>
+    </section>
+</main>
+<style>
+    main {
+        padding-top: 2rem;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .button-search {
+        text-align: center;
+        margin-top: 2rem;
+        padding-bottom: 3rem;
+    }
+
+    .encyclopedia-btn {
+        display: inline-block;
+        padding: 1rem 3rem;
+        background: #8B0000;
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        transition: background 0.3s;
+    }
+
+        .encyclopedia-btn:hover {
+            background: #a50000;
+        }
+
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        padding: 3rem 0;
+    }
+
+    .card {
+        background: #2a2a2a;
+        border: 2px solid #8B0000;
+        border-radius: 10px;
+        padding: 2rem;
+        text-align: center;
+        overflow: hidden;
+    }
+
+        .card:hover {
+            border-color: #a50000;
+            background: #333;
+        }
+
+    .card-icon {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 1rem;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover .card-icon {
+        transform: scale(1.2);
+    }
+
+    .card h3 {
+        color: white;
+        margin-bottom: 1rem;
+    }
+
+    .card p {
+        color: #cccccc;
+    }
+</style>

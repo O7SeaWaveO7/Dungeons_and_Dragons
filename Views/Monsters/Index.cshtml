@@ -1,0 +1,79 @@
+﻿@model IEnumerable<D_DWeb.Data.Entities.Monster>
+
+@{
+    ViewData["Title"] = "Monsters";
+}
+
+<div class="container mt-4">
+    <h1>Monster Management</h1>
+    <p class="lead">Browse, search, and manage D&D monsters</p>
+
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <a asp-action="Create" class="btn btn-outline-success">
+                <i class="bi bi-plus-circle"></i> Create New Monster
+            </a>
+        </div>
+        <div class="col-md-6 text-end">
+            <a asp-action="Search" class="btn btn-outline-primary">
+                <i class="bi bi-search"></i> Search Monsters
+            </a>
+        </div>
+    </div>
+
+    <!-- This part displays all the data entries from monster table -->
+    <hr />
+
+    <div class="table-responsive">
+        <!--table with Name, Index, and Url -->
+        <table class="table table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>@Html.DisplayNameFor(model => model.Name)</th>
+                    <th>@Html.DisplayNameFor(model => model.Index)</th>
+                    <th>@Html.DisplayNameFor(model => model.Url)</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- This will loop through each data with CRUD opertation -->
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td style="color:white">@Html.DisplayFor(modelItem => item.Name)</td>
+                        <td style="color: white">@Html.DisplayFor(modelItem => item.Index)</td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(item.Url))
+                            {
+                                var fullUrl = "https://www.dnd5eapi.co" + item.Url;  
+                                <a href="@fullUrl" target="_blank" class="text-decoration-none">
+                                    View Reference
+                                </a>
+                            }
+                        </td>
+                        <td>
+                            <div class="btn-group" role="group">
+                                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-info" title="View Details">
+                                    Details
+                                </a>
+                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-warning" title="Edit">
+                                    Edit
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger" title="Delete">
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info" role="alert">
+            <i class="bi bi-info-circle"></i> No monsters found in the database.
+        </div>
+    }
+</div>

@@ -1,0 +1,74 @@
+﻿[
+  {
+    "Id": 0,
+    "Index": "barbarian",
+    "Name": "Barbarian",
+    "Url": "/api/2014/classes/barbarian"
+  },
+  {
+    "Id": 0,
+    "Index": "bard",
+    "Name": "Bard",
+    "Url": "/api/2014/classes/bard"
+  },
+  {
+    "Id": 0,
+    "Index": "cleric",
+    "Name": "Cleric",
+    "Url": "/api/2014/classes/cleric"
+  },
+  {
+    "Id": 0,
+    "Index": "druid",
+    "Name": "Druid",
+    "Url": "/api/2014/classes/druid"
+  },
+  {
+    "Id": 0,
+    "Index": "fighter",
+    "Name": "Fighter",
+    "Url": "/api/2014/classes/fighter"
+  },
+  {
+    "Id": 0,
+    "Index": "monk",
+    "Name": "Monk",
+    "Url": "/api/2014/classes/monk"
+  },
+  {
+    "Id": 0,
+    "Index": "paladin",
+    "Name": "Paladin",
+    "Url": "/api/2014/classes/paladin"
+  },
+  {
+    "Id": 0,
+    "Index": "ranger",
+    "Name": "Ranger",
+    "Url": "/api/2014/classes/ranger"
+  },
+  {
+    "Id": 0,
+    "Index": "rogue",
+    "Name": "Rogue",
+    "Url": "/api/2014/classes/rogue"
+  },
+  {
+    "Id": 0,
+    "Index": "sorcerer",
+    "Name": "Sorcerer",
+    "Url": "/api/2014/classes/sorcerer"
+  },
+  {
+    "Id": 0,
+    "Index": "warlock",
+    "Name": "Warlock",
+    "Url": "/api/2014/classes/warlock"
+  },
+  {
+    "Id": 0,
+    "Index": "wizard",
+    "Name": "Wizard",
+    "Url": "/api/2014/classes/wizard"
+  }
+]
